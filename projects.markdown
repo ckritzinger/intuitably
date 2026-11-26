@@ -5,7 +5,7 @@ permalink: /projects/
 position: 2
 ---
 
-Things I have built or am in the process of building
+Things I have built or am in the process of building, on my own time. Work for clients and employers isn't listed here; for that, see [what I do](/).
 
 (approximately in reverse chronological order)
 

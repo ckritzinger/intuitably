@@ -1,3 +1,8 @@
 # Extra nav links, merged with site.pages by _includes/default/navbar.liquid.
-# Empty on purpose - overrides the theme's own menu.yml (fetched as part of
-# remote_theme), which otherwise adds a "Type on Strap" credit link.
+# Also overrides the theme's own menu.yml (fetched as part of remote_theme),
+# which otherwise adds a "Type on Strap" credit link.
+# "What I do" points at the landing page, which is hidden from the page-based
+# nav because its title is the headline.
+- title: What I do
+  url: /
+  position: 0

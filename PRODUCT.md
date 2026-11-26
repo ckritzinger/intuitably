@@ -12,7 +12,7 @@ Primary reader is Carl's professional network: recruiters, peers, and potential 
 
 ## Product Purpose
 
-Personal site combining a blog ("Rants and Epiphanies") with a portfolio of projects and a resume. Exists to give Carl a durable, self-controlled place to publish writing and demonstrate built work, rather than relying on a CV alone or third-party profiles.
+Intuitably site: the landing page (`index.markdown`) says what Intuitably does (fractional product/engineering/people work), with a blog ("Rants and Epiphanies", now at `/blog/`), a portfolio of projects and a resume behind it. Exists to give Carl a durable, self-controlled place to publish writing and demonstrate built work, rather than relying on a CV alone or third-party profiles.
 
 ## Positioning
 
@@ -32,7 +32,7 @@ Static Jekyll site built with `bundle exec jekyll build` / served via `./run.sh`
 ## Brand Commitments
 
 - Voice: first person, understated, dry. No marketing language ("revolutionary", "seamless", "powerful"). No em dashes. (Defined in CLAUDE.md; carried here as a confirmed product-level commitment.)
-- Site title "Rants and Epiphanies." and footer contact line (`humans@intuitably.com`) are existing, kept identity elements.
+- Site title "Intuitably" (was "Rants and Epiphanies." until 2026-11-26, when the landing page replaced the blog as home) and footer contact line (`humans@intuitably.com`) are existing, kept identity elements.
 - Current visual identity is `Type-on-Strap`/`minima`, but it is not a binding commitment — open to replacement. Carl's general taste runs minimalist/functional/near-brutalist, but that's a stated preference, not a locked direction; visual-world decisions belong to `new-work`/DESIGN.md, not here.
 
 ## Evidence on Hand
